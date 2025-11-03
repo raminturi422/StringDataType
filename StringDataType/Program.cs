@@ -52,6 +52,22 @@ namespace StringDataType
             Console.WriteLine(greetin.Replace("World", "C#"));
             Console.WriteLine(greetin.ToUpper());
 
+            /*
+             * String vs StringBuilder
+             * 
+             * String==>String is Immutable,best for small or infrequent modifcations.
+             * 
+             * StringBuilder:
+             * System.Text.StringBuilder)
+             * Mutable, efficient for repeated modifications (like loops, or dynamic text building).
+             * 
+             */
+
+            StringBuilder sb = new StringBuilder("Hello");
+            sb.Append(" World");
+            Console.WriteLine(sb);
+
+
 
             
         }
